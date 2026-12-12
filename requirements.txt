@@ -1,0 +1,1 @@
+# No pip dependencies. The extension uses Blender's bundled Python.

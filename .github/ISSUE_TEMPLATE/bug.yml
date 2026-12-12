@@ -1,0 +1,31 @@
+name: Bug report / 问题反馈
+description: Report a reproducible capture or Blender issue.
+body:
+  - type: markdown
+    attributes:
+      value: "Do not post phone addresses, raw packets, personal footage or private .blend files. 请勿上传个人信息或私有资产。"
+  - type: input
+    id: versions
+    attributes:
+      label: Blender, VoxWink, OS and rig versions / 版本
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Target / 模型
+      options:
+        - ChestnutMC sample
+        - ChestnutMC (my file)
+        - ARKit shape keys
+        - Pip
+        - Other or not loaded
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps, expected and actual result / 复现步骤、预期与实际表现
+      description: Include launcher vs extension, offline vs live, and the status label.
+    validations:
+      required: true

@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+id = "voxwink"
+version = "0.1.0"
+name = "VoxWink"
+tagline = "Drive ChestnutMC and ARKit faces with your iPhone in Blender"
+maintainer = "onlynextstep"
+type = "add-on"
+website = "https://github.com/onlynextstep/VoxWink"
+tags = ["Animation", "Rigging"]
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+network = "Receive face expressions from iFacialMocap on your local network"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", ".*"]
